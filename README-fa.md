@@ -7,8 +7,8 @@
 ایمیل: vahideh.behmard@gmail.com
 
 > پیش‌نویس آماده‌شده در ۲۴ نوامبر ۲۰۲۶ (۴ آذر ۱۴۰۵)، بر اساس ۱۰ مقاله‌ای که وحیده تایید کرده مال اوست؛ به‌روزرسانی ۲ دسامبر ۲۰۲۶ (۱۱ آذر ۱۴۰۵) با تحصیلات، ایمیل، مقاله در دست بررسی و وبلاگ‌ها.
-> ORCID و گوگل اسکالر: او هر دو را دارد، لینک‌ها **[تکمیل شود — لینک را بفرستد]** — چیزی در اینجا ساخته نشده است.
-> حساب گیت‌هاب: VahidehB — ‏https://github.com/VahidehB‏ (ساخته‌شده در ۲ دسامبر ۲۰۲۶؛ رزومه هنوز آنجا منتشر نشده — گیت‌هاب کد یک‌بارمصرف به ایمیل او فرستاده است).
+> ORCID: https://orcid.org/0000-0002-2179-9902 — تاییدشده در ۲ دسامبر ۲۰۲۶. گوگل اسکالر: https://scholar.google.com/citations?user=IZjeboUAAAAJ&hl=en
+> حساب گیت‌هاب: VahidehB — ‏https://github.com/VahidehB‏ (ساخته‌شده در ۲ دسامبر ۲۰۲۶؛ رزومه در ۲ دسامبر ۲۰۲۶ در https://github.com/VahidehB/vahideh-behmard-resume منتشر شد و به‌صورت زنده تایید شد).
 
 ---
 
@@ -103,8 +103,8 @@
 ## پروفایل‌ها
 
 - سیویلیکا: https://civilica.com/p/685142
-- ORCID: **[تکمیل شود — لینک را بفرستد]**
-- گوگل اسکالر: **[تکمیل شود — لینک را بفرستد]**
+- ORCID: https://orcid.org/0000-0002-2179-9902
+- گوگل اسکالر: https://scholar.google.com/citations?user=IZjeboUAAAAJ&hl=en
 - ایمیل: vahideh.behmard@gmail.com
 - گیت‌هاب: https://github.com/VahidehB
 
