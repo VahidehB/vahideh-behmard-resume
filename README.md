@@ -7,8 +7,8 @@ MSc in Midwifery, graduated from Gonabad University of Medical Sciences. Researc
 Email: vahideh.behmard@gmail.com
 
 > Draft prepared 2026-11-24 from the 10 articles Vahideh confirmed as hers, updated 2026-12-02 with her education, email, submitted article and blogs.
-> ORCID and Google Scholar: she has both, links **[to add — send the links]** — nothing has been invented here.
-> GitHub account: VahidehB — https://github.com/VahidehB (created 2026-12-02; resume not yet published there — GitHub asked for a one-time code sent to her email).
+> ORCID: https://orcid.org/0000-0002-2179-9902 — verified 2026-12-02. Google Scholar: https://scholar.google.com/citations?user=IZjeboUAAAAJ&hl=en
+> GitHub account: VahidehB — https://github.com/VahidehB (created 2026-12-02; resume published 2026-12-02 at https://github.com/VahidehB/vahideh-behmard-resume, verified live).
 
 ---
 
@@ -103,8 +103,8 @@ Email: vahideh.behmard@gmail.com
 ## Profiles
 
 - Civilica: https://civilica.com/p/685142
-- ORCID: **[to add — link from Vahideh]**
-- Google Scholar: **[to add — link from Vahideh]**
+- ORCID: https://orcid.org/0000-0002-2179-9902
+- Google Scholar: https://scholar.google.com/citations?user=IZjeboUAAAAJ&hl=en
 - Email: vahideh.behmard@gmail.com
 - GitHub: https://github.com/VahidehB
 
