@@ -16,7 +16,7 @@ Email: vahideh.behmard@gmail.com
 
 - **MSc in Midwifery** — Gonabad University of Medical Sciences, entry 1397 (2018–19). Graduated.
 - **BSc in Midwifery** — entry 1395 (2016–17).
-- **Associate Degree (کاردانی) in Midwifery** — entry 1385 (2006–07).
+- **Associate Degree (فوق دیپلم / کاردانی) in Midwifery** — entry 1385 (2006–07).
 
 ---
 
